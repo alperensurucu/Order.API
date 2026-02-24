@@ -1,0 +1,11 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# Local secrets
+Order.API/appsettings.Development.json
+mysql/docker/.env
+
+# Keep main config
+!Order.API/appsettings.json
